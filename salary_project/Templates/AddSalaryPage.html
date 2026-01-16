@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+
+
+{% block body %}
+
+<h2>Add Salary</h2>
+
+<form action="" method="POST" enctype="multipart/form-data">
+  
+  {% csrf_token %}
+
+  <label for="fname">Employee Name</label>
+  <input type="text" id="fname" name="EmployeName" placeholder="Employee name..">
+
+  <label for="fname">Basic Salary</label>
+  <input type="text" id="fname" name="BasicSalary" placeholder="Basic Salary">
+
+  <label for="fname">HRA</label>
+  <input type="text" id="hra" name="HRA" placeholder="Enter HRA">
+
+  <label for="fname">Bonus</label>
+  <input type="text" id="bonus" name="Bonus" placeholder="Enter Bonus">
+
+  <label for="fname">Tax Percentage</label>
+  <input type="text" id="bonus" name="TaxPercentage" placeholder="Enter Bonus">
+
+
+  <label for="lname">Employee Photo</label>
+  <input type="file" id="ephoto" name="EmployeePhoto" placeholder="Your last name..">
+
+
+  
+  <input type="submit" value="Submit">
+</form>
+
+{% endblock body %}
